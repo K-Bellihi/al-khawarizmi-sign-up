@@ -3,7 +3,9 @@
 Official signup and welcome page for the **AL-KHAWARIZMI IT & Robotics Club**.
 
 Students can learn about the club, submit their membership application, and connect with the community through social media and WhatsApp.
+## Live Demo
 
+**[Visit the Live Website] https://alkhawarizmi-signup.netlify.app/**
 ## Features
 
 * **Responsive CSS Grid Layout** — Organized desktop 5×5 grid layout that adapts cleanly to mobile screens.
